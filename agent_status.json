@@ -1,0 +1,1 @@
+{"PortScannerAgent": {"tasks": 1, "errors": 1, "last_run": "2025-07-25T07:43:51.598293"}, "ThreatIntelAgent": {"tasks": 1, "errors": 1, "last_run": "2025-07-25T07:43:51.598293"}, "VulnerabilityScanner": {"tasks": 1, "errors": 1, "last_run": "2025-07-25T07:43:51.598293"}, "ForensicsAgent": {"tasks": 1, "errors": 1, "last_run": "2025-07-25T07:43:51.598293"}}

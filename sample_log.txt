@@ -1,0 +1,6 @@
+INFO: System startup at 2024-01-15 10:00:00
+ERROR: Unauthorized access attempt from IP 192.168.1.100
+WARNING: Suspicious executable detected: malware.exe
+ALERT: Trojan.Win32.Generic found in C:/temp/
+ERROR: SQL injection exploit attempt blocked
+INFO: System scan completed successfully

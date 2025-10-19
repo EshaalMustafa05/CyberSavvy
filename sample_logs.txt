@@ -1,0 +1,5 @@
+System started successfully
+User login detected
+ERROR: Unauthorized access attempt
+WARNING: Suspicious file trojan.exe detected
+System running normally
